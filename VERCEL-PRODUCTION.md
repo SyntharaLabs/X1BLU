@@ -1,7 +1,7 @@
 # Vercel Production Source Backup
 
 - Production URL: `https://x1blu.vercel.app`
-- Immutable Production deployment: `dpl_C4b2nkw6YcfZYibg6SoYP3KQPdjs`
+- Immutable Production deployment: `dpl_Em6GpPchYdgoXmwfsEaoRtdcFa1w`
 - GitHub repository: `SyntharaLabs/X1BLU` (private)
 - Recovery date: `2026-08-21`
 
