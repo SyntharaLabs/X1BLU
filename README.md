@@ -1,6 +1,6 @@
 # BLU Landing Page
 
-A static, responsive pre-launch landing page for BLU.
+A static, responsive landing page for BLU on X1.
 
 ## Preview
 
@@ -12,9 +12,11 @@ python3 -m http.server 8740 --bind 127.0.0.1
 
 Open <http://127.0.0.1:8740/index.html>.
 
-## Launch updates
+## Official token links
 
-The contract-address and X1 Screener controls are intentionally disabled and marked **Coming soon**. Add official, verified values only after launch.
+- Contract: `FHRPdWNVFzHxjojUx6pDnNqxkzz2Fa5CJJEEPr19eFtF`
+- Market: Degen
+- Chart: X1SCR
 
 ## Files
 
