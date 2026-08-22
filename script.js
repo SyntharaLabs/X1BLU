@@ -30,4 +30,41 @@
       });
     }, { passive: true });
   }
+
+  const splashVideo = document.querySelector('.hero-video');
+  const splashButton = document.querySelector('.splash-button');
+  const splashLabel = splashButton?.querySelector('strong');
+
+  if (mark && splashVideo && splashButton && splashLabel) {
+    splashVideo.load();
+
+    const resetButton = () => {
+      splashButton.disabled = false;
+      splashLabel.textContent = 'Splash Again';
+      splashButton.setAttribute('aria-label', 'Replay the BLU whale splash-down animation');
+    };
+
+    splashButton.addEventListener('click', async () => {
+      splashButton.disabled = true;
+      splashLabel.textContent = 'Splashing…';
+      splashVideo.currentTime = 0;
+      mark.classList.add('is-playing');
+
+      try {
+        await splashVideo.play();
+        splashButton.disabled = false;
+      } catch (_error) {
+        mark.classList.remove('is-playing');
+        splashLabel.textContent = 'Splash Down';
+        splashButton.disabled = false;
+      }
+    });
+
+    splashVideo.addEventListener('ended', resetButton);
+    splashVideo.addEventListener('error', () => {
+      mark.classList.remove('is-playing');
+      splashLabel.textContent = 'Splash Down';
+      splashButton.disabled = false;
+    });
+  }
 })();
